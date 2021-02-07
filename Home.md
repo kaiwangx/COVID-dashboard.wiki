@@ -35,9 +35,9 @@ Click to see a video demo - [Map Page Demo](https://drive.google.com/file/d/1ZUE
 * Further graph customization options
 * Push notifications for extreme changes
 * Qualitative Covid information support
-*> Vaccination
-*> Test locations
-*> Local laws
+> Vaccination
+> Test locations
+> Local laws
 
 
 
