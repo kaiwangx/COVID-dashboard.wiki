@@ -8,3 +8,17 @@ The beginning of this project began with a two week Google design sprint which b
 ### Project Epic:
 **As a participant in this pandemic, I want personalized Covid information so that I can stay informed with minimal effort.**
 
+Our project Epic, composed from the feedback of our end users and modified as we continuously came out with new prototypes over the course of the semester was then broken down into the user stories seen below.
+
+### User Story:
+**As a person that must periodically leave my house, I want to get specific Covid information about my local community.** 
+
+To meet this user requirement we developed a home page full of comprehensive visualizations all based on the user entered zip code. Using public API's provided by New York Times and the COVID tracking project we could provide extensive statistics on a community and state level. Additionally using the guidance of our user interviews during demos and our mentors we fine tuned our visualizations to best fit the end user. 
+
+Click to see a video demo - [Home Screen Demo](https://drive.google.com/file/d/1MS-52cMm33vJt6pbXhVFBfThGnxBJDZn/view?usp=sharing)
+
+
+
+
+
+
