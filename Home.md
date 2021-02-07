@@ -8,7 +8,7 @@ The beginning of this project began with a two week Google design sprint which b
 ### Project Epic:
 **As a participant in this pandemic, I want personalized Covid information so that I can stay informed with minimal effort.**
 
-Our project Epic, composed from the feedback of our end users and modified as we continuously came out with new prototypes over the course of the semester was then broken down into the user stories seen below.
+Our project Epic, composed from the feedback of our end users and modified as we continuously came out with and reviewed new prototypes over the course of the semester was then broken down into the user stories seen below.
 
 ### User Story:
 **As a person that must periodically leave my house, I want to get specific Covid information about my local community.** 
@@ -20,7 +20,7 @@ Click to see a video demo - [Home Screen Demo](https://drive.google.com/file/d/1
 ### User Story:
 **As a active user I want to see local Covid hot spots so that I can adjust my outside travel accordingly.** 
 
-To meet this user requirement we created a Map Page centered around the users location that was backed using a combination of reported user data and API calls. Zoom out and you get to see a map showing areas in the state with high density infection rates, zoom in and the view changes to local infections powered by user reports in your community.
+To meet this user requirement we created a Map Page centered around the users location that was backed using a combination of reported user data and API calls. Zoom out and you get to see a map showing areas in the state with high density infection rates, zoom in and the view changes to local infections powered by user reports in your community. This utility allows the user to see geographic hot spots in their community that they can then avoid.
 
 Click to see a video demo - [Symptom Checker Demo](https://drive.google.com/file/d/1X2fOdlR-RfJwoJ_EB3J7HdmrgOQSgHbl/view?usp=sharing)
 
